@@ -9,3 +9,5 @@ https://prezi.com/ - presentations service
 label encoder
 
 pos_weight in xgboost for class importance
+
+xgbfi - feature importance lib for xgboost
