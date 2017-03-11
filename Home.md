@@ -7,3 +7,5 @@ https://github.com/Microsoft/LightGBM - similar to xgboost, but faster and bette
 https://prezi.com/ - presentations service
 
 label encoder
+
+pos_weight in xgboost for class importance
