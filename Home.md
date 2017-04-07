@@ -3,6 +3,7 @@ Welcome to the ML wiki!
 Контекстные бандиты. Не знаю что это, но что-то полезное для работы с клиентом. Читай.
 - http://engineering.richrelevance.com/personalization-contextual-bandits/
 - http://tech.adroll.com/blog/data-science/2017/03/06/thompson-sampling-bayesian-factorization-machines.html
+- http://tech.adroll.com/blog/data-science/2017/03/06/thompson-sampling-bayesian-factorization-machines.html
 
 Cost of living
 - https://www.numbeo.com/cost-of-living/comparison.jsp
