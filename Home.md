@@ -4,17 +4,17 @@ Welcome to the ML wiki!
 - http://engineering.richrelevance.com/personalization-contextual-bandits/
 - http://tech.adroll.com/blog/data-science/2017/03/06/thompson-sampling-bayesian-factorization-machines.html
 
-cost of living
-https://www.numbeo.com/cost-of-living/comparison.jsp
+Cost of living
+- https://www.numbeo.com/cost-of-living/comparison.jsp
 
 Road Map on deep learning.
-https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap
+- https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap
 
 Similar to xgboost, but faster and better works with nominal scale.
-https://github.com/Microsoft/LightGBM
+- https://github.com/Microsoft/LightGBM
 
 Presentations service
-https://prezi.com/
+- https://prezi.com/
 
 label encoder
 pos_weight in xgboost for class importance
