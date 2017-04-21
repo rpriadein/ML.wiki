@@ -14,6 +14,9 @@ Road Map on deep learning.
 Similar to xgboost, but faster and better works with nominal scale.
 - https://github.com/Microsoft/LightGBM
 
+recommender systems
+- https://docviewer.yandex.ru/view/251964917/?*=XN%2FThtNpXb1RRiDkj6ZWA1ZAU8h7InVybCI6InlhLWRpc2stcHVibGljOi8vaFBteG9QQ29NTnBwaURtLzl3aXJHU1NwTUwyMzVGbFhMdnBDMmU4bXpSbz0iLCJ0aXRsZSI6IlBvc3Rlci5wZGYiLCJ1aWQiOiIyNTE5NjQ5MTciLCJ5dSI6IjI4MDczNTA4MjE0ODg5ODM3MjAiLCJub2lmcmFtZSI6ZmFsc2UsInRzIjoxNDkyNzc0ODg4ODY4fQ%3D%3D
+
 Presentations service
 - https://prezi.com/
 
