@@ -1,5 +1,8 @@
 Welcome to the ML wiki!
 
+clickstream analysis.
+- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.541.9557&rep=rep1&type=pdf
+
 Контекстные бандиты. Не знаю что это, но что-то полезное для работы с клиентом. Читай.
 - http://engineering.richrelevance.com/personalization-contextual-bandits/
 - http://tech.adroll.com/blog/data-science/2017/03/06/thompson-sampling-bayesian-factorization-machines.html
