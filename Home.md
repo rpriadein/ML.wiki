@@ -1,5 +1,7 @@
 Welcome to the ML wiki!
 
+
+
 clickstream analysis.
 - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.541.9557&rep=rep1&type=pdf
 
@@ -27,3 +29,6 @@ label encoder
 pos_weight in xgboost for class importance
 
 xgbfi - feature importance lib for xgboost
+
+feature hashing
+the FTRL-Proximal online learning algorithm - улучшенная версия метода стохастического градиента
