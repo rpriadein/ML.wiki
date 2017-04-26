@@ -32,3 +32,8 @@ xgbfi - feature importance lib for xgboost
 
 feature hashing
 the FTRL-Proximal online learning algorithm - улучшенная версия метода стохастического градиента
+
+Quality metrics:
+- NDCG
+- R-score
+- F-score
