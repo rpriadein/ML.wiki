@@ -1,6 +1,9 @@
 Welcome to the ML wiki!
 
 
+custom visual AI
+https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/
+
 
 clickstream analysis.
 - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.541.9557&rep=rep1&type=pdf
