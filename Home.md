@@ -1,5 +1,7 @@
 Welcome to the ML wiki!
 
+Soccer data
+https://www.jokecamp.com/blog/guide-to-football-and-soccer-data-and-apis/
 
 custom visual AI
 https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/
